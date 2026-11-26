@@ -2,7 +2,7 @@
   "engine": "epu-latest-engine-v1",
   "matcher": "fast-epu-matcher-v1",
   "keywords_file": "G:\\My Drive\\News_Articles_Africa_Workbook\\Main_Monthly_Scrapper\\EPU_Index_Latest\\keywords\\epu_latest_country_keywords.json",
-  "keywords_fingerprint": "7a569243279d",
+  "keywords_fingerprint": "a7f891179e5e",
   "countries": [
     "Algeria",
     "Angola",
@@ -218,6 +218,6 @@
   "baseline_folder": "G:\\My Drive\\News_Articles_Africa_Workbook\\Main_Monthly_Scrapper\\EPU_Index_Latest\\baselines\\fixed_2015-01_to_2025-12_egpu",
   "gdp_file": "G:\\My Drive\\News_Articles_Africa_Workbook\\Main_Monthly_Scrapper\\EPU_Index_Latest\\data\\gdp_ppp_monthly_wide.csv",
   "gdp_after_history": "anchor",
-  "created": "2026-11-02T00:34:28",
+  "created": "2026-11-19T07:50:11",
   "no_plots": false
 }
